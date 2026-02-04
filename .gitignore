@@ -1,0 +1,23 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore old files
+blvnk.html
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore logs
+*.log
+
+# Ignore environment files
+.env
+.env.local

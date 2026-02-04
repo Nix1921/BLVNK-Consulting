@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact BLVNK Consulting for environmental compliance support - book a free consultation for your Gold Coast construction project.">
+    <title>Contact | BLVNK Consulting</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-new.jpeg" alt="BLVNK Consulting" style="height: 60px; width: auto;">
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section style="padding: 80px 0 60px;">
+        <div class="container text-center">
+            <span class="mono">// Get in Touch</span>
+            <h1 style="font-size: clamp(2.5rem, 6vw, 4rem); margin: 1rem 0;">Let's Talk Compliance</h1>
+            <p style="max-width: 700px; margin: 0 auto; color: var(--slate-light); font-size: 1.1rem;">
+                Book a free 30-minute consultation to discuss your environmental compliance needs.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section style="background: var(--obsidian-light);">
+        <div class="container">
+            <div class="grid-3">
+                <div class="card text-center">
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1rem;">📧</h3>
+                    <h3>Email</h3>
+                    <p style="color: var(--slate-light); margin-bottom: 1rem;">For quotes, questions, or general
+                        inquiries</p>
+                    <a href="mailto:nik.smilevski@gmail.com"
+                        style="color: var(--teal); text-decoration: none; font-weight: 600;">nik.smilevski@gmail.com</a>
+                </div>
+
+                <div class="card text-center">
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1rem;">📍</h3>
+                    <h3>Location</h3>
+                    <p style="color: var(--slate-light); margin-bottom: 1rem;">Servicing all of Gold Coast and surrounds
+                    </p>
+                    <p style="color: var(--teal); font-weight: 600;">Gold Coast, QLD</p>
+                </div>
+
+                <div class="card text-center">
+                    <h3 style="font-size: 2.5rem; margin-bottom: 1rem;">⚡</h3>
+                    <h3>Response Time</h3>
+                    <p style="color: var(--slate-light); margin-bottom: 1rem;">We aim to respond within</p>
+                    <p style="color: var(--teal); font-weight: 600;">24 Hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section>
+        <div class="container">
+            <div style="max-width: 700px; margin: 0 auto;">
+                <div class="text-center mb-3">
+                    <span class="mono">// Request a Quote</span>
+                    <h2 style="font-size: 2.5rem; margin-top: 1rem;">Send Us a Message</h2>
+                </div>
+
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
+                    style="background: rgba(255, 255, 255, 0.03); padding: 3rem; border-left: 3px solid var(--slate);">
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="name"
+                            style="display: block; margin-bottom: 0.5rem; color: var(--teal); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Name
+                            *</label>
+                        <input type="text" id="name" name="name" required
+                            style="width: 100%; padding: 1rem; background: var(--obsidian); border: 1px solid var(--slate); color: var(--white); font-family: 'Inter', sans-serif; font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="email"
+                            style="display: block; margin-bottom: 0.5rem; color: var(--teal); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Email
+                            *</label>
+                        <input type="email" id="email" name="email" required
+                            style="width: 100%; padding: 1rem; background: var(--obsidian); border: 1px solid var(--slate); color: var(--white); font-family: 'Inter', sans-serif; font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="phone"
+                            style="display: block; margin-bottom: 0.5rem; color: var(--teal); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Phone</label>
+                        <input type="tel" id="phone" name="phone"
+                            style="width: 100%; padding: 1rem; background: var(--obsidian); border: 1px solid var(--slate); color: var(--white); font-family: 'Inter', sans-serif; font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="company"
+                            style="display: block; margin-bottom: 0.5rem; color: var(--teal); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Company</label>
+                        <input type="text" id="company" name="company"
+                            style="width: 100%; padding: 1rem; background: var(--obsidian); border: 1px solid var(--slate); color: var(--white); font-family: 'Inter', sans-serif; font-size: 1rem;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="service"
+                            style="display: block; margin-bottom: 0.5rem; color: var(--teal); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Service
+                            Interested In</label>
+                        <select id="service" name="service"
+                            style="width: 100%; padding: 1rem; background: var(--obsidian); border: 1px solid var(--slate); color: var(--white); font-family: 'Inter', sans-serif; font-size: 1rem;">
+                            <option value="">Select a service...</option>
+                            <option value="site-inspections">Site Inspections & Reports</option>
+                            <option value="pre-audit">Pre-Audit Health Check</option>
+                            <option value="emp">Environmental Management Plan</option>
+                            <option value="esc">ESC Design</option>
+                            <option value="tender">Tender Support</option>
+                            <option value="iso">ISO Readiness Consulting</option>
+                            <option value="other">Other / Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <label for="message"
+                            style="display: block; margin-bottom: 0.5rem; color: var(--teal); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">Message
+                            *</label>
+                        <textarea id="message" name="message" required rows="6"
+                            style="width: 100%; padding: 1rem; background: var(--obsidian); border: 1px solid var(--slate); color: var(--white); font-family: 'Inter', sans-serif; font-size: 1rem; resize: vertical;"
+                            placeholder="Tell us about your project and compliance needs..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn"
+                        style="width: 100%; text-align: center; cursor: pointer; border: none;">Send Message</button>
+                </form>
+
+                <p style="text-align: center; margin-top: 2rem; color: var(--slate-light); font-size: 0.9rem;">
+                    Or email directly: <a href="mailto:nik.smilevski@gmail.com"
+                        style="color: var(--teal); text-decoration: none;">nik.smilevski@gmail.com</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What to Expect -->
+    <section style="background: var(--obsidian-light);">
+        <div class="container">
+            <div class="text-center mb-3">
+                <span class="mono">// Our Process</span>
+                <h2 style="font-size: 2.5rem; margin-top: 1rem;">What Happens Next?</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="card text-center">
+                    <h3 style="color: var(--teal); font-size: 2.5rem; margin-bottom: 1rem;">1</h3>
+                    <h3>We Respond</h3>
+                    <p style="color: var(--slate-light);">You'll hear back within 24 hours to schedule your free
+                        30-minute consultation.</p>
+                </div>
+
+                <div class="card text-center">
+                    <h3 style="color: var(--teal); font-size: 2.5rem; margin-bottom: 1rem;">2</h3>
+                    <h3>We Discuss</h3>
+                    <p style="color: var(--slate-light);">We'll talk through your project, compliance needs, and
+                        identify the right solution.</p>
+                </div>
+
+                <div class="card text-center">
+                    <h3 style="color: var(--teal); font-size: 2.5rem; margin-bottom: 1rem;">3</h3>
+                    <h3>We Deliver</h3>
+                    <p style="color: var(--slate-light);">You receive a clear quote and timeline. If you proceed, we get
+                        to work immediately.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+        <div class="container">
+            <div class="text-center mb-3">
+                <span class="mono">// Common Questions</span>
+                <h2 style="font-size: 2.5rem; margin-top: 1rem;">Frequently Asked Questions</h2>
+            </div>
+
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="card" style="margin-bottom: 1.5rem;">
+                    <h3>Do you travel outside Gold Coast?</h3>
+                    <p style="color: var(--slate-light);">Yes, we service Gold Coast and surrounding areas including
+                        Brisbane, Logan, and northern NSW. Travel fees may apply for projects outside Gold Coast.</p>
+                </div>
+
+                <div class="card" style="margin-bottom: 1.5rem;">
+                    <h3>How quickly can you deliver an EMP?</h3>
+                    <p style="color: var(--slate-light);">Standard turnaround is 5-7 business days. For urgent projects,
+                        we can deliver within 48 hours (rush fees apply).</p>
+                </div>
+
+                <div class="card" style="margin-bottom: 1.5rem;">
+                    <h3>Do you offer ongoing support contracts?</h3>
+                    <p style="color: var(--slate-light);">Yes, we offer monthly retainer arrangements for contractors
+                        who need regular inspections or ongoing compliance support. Contact us to discuss your needs.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>What payment methods do you accept?</h3>
+                    <p style="color: var(--slate-light);">We accept bank transfer, credit card, and for established
+                        clients, we offer 14-day payment terms on invoices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section
+        style="background: linear-gradient(135deg, rgba(0, 209, 255, 0.1) 0%, rgba(0, 153, 204, 0.1) 100%); border: none;">
+        <div class="container text-center">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Ready to De-Risk Your Project?</h2>
+            <p style="font-size: 1.1rem; color: var(--slate-light); max-width: 600px; margin: 0 auto 2rem;">
+                Free consultation. No obligation. Just expert advice on your compliance needs.
+            </p>
+            <a href="mailto:nik.smilevski@gmail.com" class="btn" style="font-size: 1.1rem; padding: 1.2rem 3rem;">Email
+                Us Now</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 BLVNK Consulting | Gold Coast, QLD</p>
+            <p>B.Eng (Hons) | M.Sustainability | Lead Auditor (ISO 14001, 45001, 9001)</p>
+            <p style="margin-top: 1.5rem;">
+                <a href="mailto:nik.smilevski@gmail.com">nik.smilevski@gmail.com</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
