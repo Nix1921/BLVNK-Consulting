@@ -85,6 +85,10 @@ nav {
     color: var(--teal);
 }
 
+.logo img {
+    mix-blend-mode: lighten;
+}
+
 .nav-links {
     display: flex;
     gap: 2.5rem;
@@ -172,6 +176,28 @@ nav {
 .btn-secondary:hover {
     border-color: var(--teal);
     color: var(--teal);
+}
+
+/* Hero */
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 0;
+}
+
+/* Page Header (inner pages) */
+.page-header {
+    padding: 80px 0 60px;
+}
+
+/* Stats Row */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
 }
 
 /* Sections */
@@ -291,6 +317,24 @@ footer a:hover {
         transform: translateY(0);
         opacity: 1;
         pointer-events: all;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 80px 0 60px;
+    }
+
+    .page-header {
+        padding: 60px 0 40px;
+    }
+
+    .stats {
+        gap: 2rem;
+    }
+
+    .btn {
+        padding: 0.9rem 2rem;
+        font-size: 0.85rem;
     }
 
     section {
