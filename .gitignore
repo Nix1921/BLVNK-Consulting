@@ -1,23 +1,43 @@
-# Ignore system files
+# macOS
 .DS_Store
-Thumbs.db
+.AppleDouble
+.LSOverride
 
-# Ignore old files
-blvnk.html
+# Thumbnails
+._*
 
-# Ignore Python cache
-__pycache__/
-*.pyc
+# Backup files
+*-backup.*
+*-original-backup.*
+*.bak
 
-# Ignore editor files
+# Editor
 .vscode/
 .idea/
 *.swp
-*.swo
 
-# Ignore logs
+# Logs
 *.log
 
-# Ignore environment files
-.env
-.env.local
+# Agent files (not needed for production)
+.agent/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Outputs (drafts/working files)
+outputs/
+blvnk-consulting-*.md
+proposal-template/
+
+# Old logo files
+images/*-backup.*
+images/*-original.*
+images/*-aggressive.*
+images/*-clean.*
+images/*-flood.*
+images/*-imagemagick.*
+images/*-previous.*
+images/logo-new.*

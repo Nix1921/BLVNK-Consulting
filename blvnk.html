@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLVNK Consulting | Site Compliance & Auditing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root { --obsidian: #121212; --white: #FFFFFF; --teal: #00D1FF; --slate: #4A4A4A; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--obsidian); color: var(--white); font-family: 'Inter', sans-serif; line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; text-transform: uppercase; letter-spacing: 2px; }
+        .mono { font-family: 'JetBrains Mono', monospace; color: var(--teal); font-size: 0.85rem; text-transform: uppercase; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+        section { padding: 80px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        nav { padding: 2rem 0; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; background: rgba(18,18,18,0.9); backdrop-filter: blur(10px); z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: 4px; }
+        .nav-links a { color: var(--white); text-decoration: none; margin-left: 2rem; font-size: 0.9rem; font-weight: 600; }
+        .hero { height: 70vh; display: flex; flex-direction: column; justify-content: center; }
+        .hero h1 { font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 1rem; line-height: 1; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .service-card { background: rgba(255, 255, 255, 0.03); padding: 2rem; border-left: 2px solid var(--slate); transition: 0.3s; }
+        .service-card:hover { border-left: 2px solid var(--teal); background: rgba(255, 255, 255, 0.05); }
+        .btn { display: inline-block; background: var(--teal); color: var(--obsidian); padding: 1rem 2rem; text-decoration: none; font-weight: 700; text-transform: uppercase; margin-top: 2rem; }
+        footer { padding: 4rem 0; text-align: center; color: var(--slate); font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav><div class="logo">BLVNK</div></nav>
+        <section class="hero">
+            <span class="mono">// Status: Operational</span>
+            <h1>ZERO RISK.<br>TOTAL COMPLIANCE.</h1>
+            <p>High-level environmental auditing and site management for Gold Coast infrastructure[cite: 1].</p>
+            <a href="mailto:nik.smilevski@gmail.com" class="btn">De-Risk Your Project</a>
+        </section>
+        <section id="services">
+            <span class="mono">// Capabilities</span>
+            <h2>Core Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Site Audits & Compliance</h3>
+                    <p>Lead Auditor inspections (ISO 14001, 45001, 9001) and pre-audit health checks[cite: 13].</p>
+                </div>
+                <div class="service-card">
+                    <h3>Technical Documentation</h3>
+                    <p>Tailored EMPs and IECA Advanced Erosion & Sediment Control (ESC) designs[cite: 14].</p>
+                </div>
+                <div class="service-card">
+                    <h3>Tender Readiness</h3>
+                    <p>ESG alignment and sustainability trials for Tier 1 and government contracts[cite: 12].</p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 BLVNK Consulting | Gold Coast, QLD [cite: 1] | B.Eng (Hons) | M.Sustainability | Lead Auditor [cite: 8, 10, 13]</p>
+        </footer>
+    </div>
+</body>
+</html>
