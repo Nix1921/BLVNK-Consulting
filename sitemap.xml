@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://DOMAIN_PLACEHOLDER/</loc>
+        <loc>https://blvnkterra.space/</loc>
         <priority>1.0</priority>
         <changefreq>monthly</changefreq>
     </url>
     <url>
-        <loc>https://DOMAIN_PLACEHOLDER/services.html</loc>
+        <loc>https://blvnkterra.space/services.html</loc>
         <priority>0.9</priority>
         <changefreq>monthly</changefreq>
     </url>
     <url>
-        <loc>https://DOMAIN_PLACEHOLDER/about.html</loc>
+        <loc>https://blvnkterra.space/about.html</loc>
         <priority>0.7</priority>
         <changefreq>monthly</changefreq>
     </url>
     <url>
-        <loc>https://DOMAIN_PLACEHOLDER/case-studies.html</loc>
+        <loc>https://blvnkterra.space/case-studies.html</loc>
         <priority>0.8</priority>
         <changefreq>monthly</changefreq>
     </url>
     <url>
-        <loc>https://DOMAIN_PLACEHOLDER/resources.html</loc>
+        <loc>https://blvnkterra.space/resources.html</loc>
         <priority>0.7</priority>
         <changefreq>weekly</changefreq>
     </url>
     <url>
-        <loc>https://DOMAIN_PLACEHOLDER/contact.html</loc>
+        <loc>https://blvnkterra.space/contact.html</loc>
         <priority>0.8</priority>
         <changefreq>monthly</changefreq>
     </url>
