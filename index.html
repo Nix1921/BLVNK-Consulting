@@ -5,14 +5,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="BLVNK Consulting - Tier 1 environmental compliance expertise for Gold Coast civil contractors. Site audits, EMPs, ESC designs without the Tier 1 price tag.">
+        content="BLVNK Terra - Environmental compliance and AASB S2 climate reporting for Australian businesses. Site audits, EMPs, ESC designs, and mandatory climate disclosure services.">
     <meta name="keywords"
-        content="environmental compliance Gold Coast, civil contractor EMP, ESC inspection, site audits, environmental management plan">
-    <title>BLVNK Consulting | Environmental Compliance for Civil Contractors</title>
+        content="environmental compliance Gold Coast, AASB S2 climate reporting, civil contractor EMP, ESC inspection, sustainability reporting, climate risk assessment">
+    <title>BLVNK Terra | Environmental Compliance & Climate Reporting</title>
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="canonical" href="https://blvnkterra.space/">
+    <meta name="theme-color" content="#121212">
+    <!-- Open Graph -->
+    <meta property="og:title" content="BLVNK Terra | Environmental Compliance & Climate Reporting">
+    <meta property="og:description" content="Tier 1 environmental expertise for Gold Coast civil contractors. Site audits, EMPs, ESC designs, AASB S2 climate reporting.">
+    <meta property="og:url" content="https://blvnkterra.space/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="BLVNK Terra">
+    <meta property="og:locale" content="en_AU">
+    <meta property="og:image" content="https://blvnkterra.space/images/og-image.jpg">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BLVNK Terra | Environmental Compliance & Climate Reporting">
+    <meta name="twitter:description" content="Tier 1 environmental expertise for Gold Coast civil contractors. Site audits, EMPs, ESC designs, AASB S2 climate reporting.">
+    <meta name="twitter:image" content="https://blvnkterra.space/images/og-image.jpg">
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "BLVNK Terra",
+        "description": "Environmental compliance and AASB S2 climate reporting services for Australian businesses. Tier 1 expertise for civil contractors and mid-market entities.",
+        "url": "https://blvnkterra.space/",
+        "areaServed": {
+            "@type": "City",
+            "name": "Gold Coast",
+            "addressRegion": "QLD",
+            "addressCountry": "AU"
+        },
+        "serviceType": [
+            "Environmental Compliance",
+            "Site Audits",
+            "Environmental Management Plans",
+            "Erosion & Sediment Control Design",
+            "Tender Support",
+            "ISO Readiness Consulting",
+            "AASB S2 Climate Reporting"
+        ],
+        "founder": {
+            "@type": "Person",
+            "name": "Nikola Smilevski",
+            "jobTitle": "Lead Auditor",
+            "hasCredential": [
+                "Master of Sustainability",
+                "Bachelor of Engineering (Honours)",
+                "Lead Auditor - ISO 14001",
+                "Lead Auditor - ISO 45001",
+                "Lead Auditor - ISO 9001",
+                "IECA Certified"
+            ]
+        }
+    }
+    </script>
 </head>
 
 <body>
@@ -23,13 +76,16 @@
     <nav>
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <img src="images/logo-new.jpeg" alt="BLVNK Consulting" style="height: 60px; width: auto;">
+                <picture>
+                    <source srcset="images/blvnk-terra.webp" type="image/webp">
+                    <img src="images/blvnk-terra.png" alt="BLVNK Terra" width="2816" height="1536" loading="eager">
+                </picture>
             </a>
-            <div class="menu-toggle" onclick="toggleMenu()">
+            <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMenu()">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
             <div class="nav-links" id="navLinks">
                 <a href="index.html" class="active">Home</a>
                 <a href="services.html">Services</a>
@@ -42,55 +98,72 @@
     </nav>
 
     <!-- Hero Section -->
-    <section id="main-content" class="hero">
-        <div class="container">
-            <span class="mono">// Status: Operational</span>
-            <h1 style="font-size: clamp(2.5rem, 8vw, 5.5rem); margin: 1.5rem 0; line-height: 1.1;">
-                Zero Risk. Total Compliance.
-            </h1>
-            <p style="font-size: 1.2rem; max-width: 700px; color: var(--slate-light); margin-bottom: 2rem;">
-                Tier 1 environmental expertise for Gold Coast civil contractors.
-                Billion-dollar project experience without the billion-dollar price tag.
+    <section class="hero" id="main-content">
+        <div class="container text-center">
+            <span class="mono">// Precision Environmental Intelligence</span>
+            <h1 class="hero-title">Tier 1 Intelligence.<br>Independent Pricing.</h1>
+            <p class="text-subtitle--hero">
+                Your site gets Lead Auditor-level compliance. Your board gets precision climate reporting.
+                Without the Tier 1 invoice.
             </p>
-            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
-                <a href="contact.html" class="btn">Get Free Consultation</a>
-                <a href="services.html" class="btn btn-secondary">View Services</a>
+            <div class="hero-buttons">
+                <a href="services.html" class="btn">View Services</a>
+                <a href="contact.html" class="btn btn-secondary">Get a Quote</a>
             </div>
         </div>
     </section>
 
+    <!-- AASB S2 Announcement Banner -->
+    <section class="bg-obsidian-light" style="padding: 80px 0 0;">
+        <div class="container">
+            <a href="services.html#climate-reporting" class="announcement-banner"
+                style="text-decoration: none; color: inherit;">
+                <div class="announcement-badge">
+                    <span class="pulse-dot"></span>
+                    NEW SERVICE
+                </div>
+                <div class="announcement-content">
+                    <h3>AASB S2 Climate Reporting — Now Available</h3>
+                    <p>
+                        Your board needs precision climate reporting. You get readiness audits, scenario analysis,
+                        and full report builds — engineered for AASB S2 compliance at a fraction of Big 4 pricing.
+                    </p>
+                </div>
+                <div class="announcement-arrow">&rarr;</div>
+            </a>
+        </div>
+    </section>
+
     <!-- Value Proposition -->
-    <section style="background: var(--obsidian-light);">
+    <section class="bg-obsidian-light reveal">
         <div class="container">
             <div class="text-center mb-3">
-                <span class="mono">// Why BLVNK</span>
-                <h2 style="font-size: 2.5rem; margin-top: 1rem;">Compliance Without Complexity</h2>
+                <span class="mono">// Where Others Estimate, We Engineer</span>
+                <h2 class="section-heading">Precision Intelligence. Independent Pricing.</h2>
             </div>
             <div class="grid-3">
                 <div class="card text-center">
-                    <h3>Tier 1 Expertise</h3>
-                    <p>Lead Auditor credentials (ISO 14001, 45001, 9001) with experience on $1B+ infrastructure
-                        projects.</p>
+                    <h3>Your Project Benefits from $1B+ Experience</h3>
+                    <p>You get Lead Auditor-level compliance — three ISO certifications (14001, 45001, 9001) and Tier 1 project expertise — at independent pricing.</p>
                 </div>
                 <div class="card text-center">
-                    <h3>Small Business Pricing</h3>
-                    <p>Fair, transparent rates designed for contractors who need quality without the corporate markup.
-                    </p>
+                    <h3>You Get Precision Without the Premium</h3>
+                    <p>Your compliance is engineered to the standard, not the budget. Transparent pricing. No corporate markup. Just intelligence.</p>
                 </div>
                 <div class="card text-center">
-                    <h3>Local Knowledge</h3>
-                    <p>Gold Coast focused - we understand local council requirements and industry relationships.</p>
+                    <h3>Your Site Passes. Every Time.</h3>
+                    <p>Council-ready reports. Board-ready disclosures. Built by an engineer. Verified by a Lead Auditor. Gold Coast focused.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Pain Points -->
-    <section>
+    <section class="reveal">
         <div class="container">
             <div class="text-center mb-3">
                 <span class="mono">// Common Challenges</span>
-                <h2 style="font-size: 2.5rem; margin-top: 1rem;">We Solve These Problems</h2>
+                <h2 class="section-heading">We Solve These Problems</h2>
             </div>
             <div class="grid-2">
                 <div class="card">
@@ -104,7 +177,7 @@
                     </h3>
                     <p>Losing contracts because you can't demonstrate environmental credentials or provide compliant
                         EMPs.</p>
-                    <p style="color: var(--teal); margin-top: 1rem; font-weight: 600;">
+                    <p class="card-callout">
                         <svg class="icon icon-success" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path fill-rule="evenodd"
                                 d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z"
@@ -124,7 +197,7 @@
                     </h3>
                     <p>Worried about council inspections, fines, or project delays due to environmental non-compliance.
                     </p>
-                    <p style="color: var(--teal); margin-top: 1rem; font-weight: 600;">
+                    <p class="card-callout">
                         <svg class="icon icon-success" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path fill-rule="evenodd"
                                 d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z"
@@ -143,7 +216,7 @@
                         ESC Complexity
                     </h3>
                     <p>Struggling with IECA-compliant erosion and sediment control designs for your projects.</p>
-                    <p style="color: var(--teal); margin-top: 1rem; font-weight: 600;">
+                    <p class="card-callout">
                         <svg class="icon icon-success" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path fill-rule="evenodd"
                                 d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z"
@@ -162,7 +235,7 @@
                         Can't Afford Full-Time
                     </h3>
                     <p>Need environmental expertise but can't justify hiring a full-time environmental officer.</p>
-                    <p style="color: var(--teal); margin-top: 1rem; font-weight: 600;">
+                    <p class="card-callout">
                         <svg class="icon icon-success" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path fill-rule="evenodd"
                                 d="M2.25 12c0-5.385 4.365-9.75 9.75-9.75s9.75 4.365 9.75 9.75-4.365 9.75-9.75 9.75S2.25 17.385 2.25 12zm13.36-1.814a.75.75 0 10-1.22-.872l-3.236 4.53L9.53 12.22a.75.75 0 00-1.06 1.06l2.25 2.25a.75.75 0 001.14-.094l3.75-5.25z"
@@ -175,14 +248,17 @@
         </div>
     </section>
 
+    <!-- Image Break -->
+    <div class="image-break image-break--storm"></div>
+
     <!-- Services Overview -->
-    <section style="background: var(--obsidian-light);">
+    <section class="bg-obsidian-light reveal">
         <div class="container">
             <div class="text-center mb-3">
                 <span class="mono">// Core Capabilities</span>
-                <h2 style="font-size: 2.5rem; margin-top: 1rem;">Services Built for Contractors</h2>
+                <h2 class="section-heading">Services Built for Contractors</h2>
             </div>
-            <div class="grid-3">
+            <div class="grid-2">
                 <div class="card">
                     <h3>Site Audits & Compliance</h3>
                     <ul>
@@ -191,7 +267,7 @@
                         <li>Lead Auditor inspections</li>
                         <li>Compliance reporting</li>
                     </ul>
-                    <a href="services.html#compliance" class="btn mt-2" style="width: 100%; text-align: center;">Learn
+                    <a href="services.html#compliance" class="btn btn--full mt-2">Learn
                         More</a>
                 </div>
                 <div class="card">
@@ -202,8 +278,7 @@
                         <li>Construction drawings</li>
                         <li>Council submissions</li>
                     </ul>
-                    <a href="services.html#documentation" class="btn mt-2"
-                        style="width: 100%; text-align: center;">Learn More</a>
+                    <a href="services.html#documentation" class="btn btn--full mt-2">Learn More</a>
                 </div>
                 <div class="card">
                     <h3>Tender & ISO Support</h3>
@@ -213,64 +288,129 @@
                         <li>ISO readiness consulting</li>
                         <li>Sustainability trials</li>
                     </ul>
-                    <a href="services.html#strategic" class="btn mt-2" style="width: 100%; text-align: center;">Learn
+                    <a href="services.html#strategic" class="btn btn--full mt-2">Learn
+                        More</a>
+                </div>
+                <div class="card card--emerald">
+                    <div class="card-new-badge">NEW</div>
+                    <h3>AASB S2 Climate Reporting</h3>
+                    <ul>
+                        <li>Readiness audits & gap analysis</li>
+                        <li>Materiality assessments</li>
+                        <li>Scenario analysis (1.5&deg;C + &gt;2.5&deg;C)</li>
+                        <li>Full sustainability report builds</li>
+                    </ul>
+                    <a href="services.html#climate-reporting" class="btn btn--emerald btn--full mt-2">Learn
                         More</a>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Image Break -->
+    <div class="image-break image-break--water"></div>
+
     <!-- Social Proof / Trust -->
-    <section>
+    <section class="reveal">
         <div class="container text-center">
             <span class="mono">// Credentials</span>
-            <h2 style="font-size: 2.5rem; margin: 1rem 0 2rem;">Proven Track Record</h2>
+            <h2 class="section-heading mb-2">Proven Track Record</h2>
             <div class="stats">
                 <div>
-                    <h3 style="font-size: 3rem; color: var(--teal);">$1B+</h3>
-                    <p style="color: var(--slate-light);">Project Value Experience</p>
+                    <h3 class="stat-number">$1B+</h3>
+                    <p class="text-muted">Project Value Experience</p>
                 </div>
                 <div>
-                    <h3 style="font-size: 3rem; color: var(--teal);">3</h3>
-                    <p style="color: var(--slate-light);">ISO Lead Auditor Certs</p>
+                    <h3 class="stat-number">3</h3>
+                    <p class="text-muted">ISO Lead Auditor Certs</p>
                 </div>
                 <div>
-                    <h3 style="font-size: 3rem; color: var(--teal);">100%</h3>
-                    <p style="color: var(--slate-light);">Gold Coast Focused</p>
+                    <h3 class="stat-number">100%</h3>
+                    <p class="text-muted">Gold Coast Focused</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section
-        style="background: linear-gradient(135deg, rgba(0, 209, 255, 0.1) 0%, rgba(0, 153, 204, 0.1) 100%); border: none;">
-        <div class="container text-center">
-            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Ready to De-Risk Your Next Project?</h2>
-            <p style="font-size: 1.1rem; color: var(--slate-light); max-width: 600px; margin: 0 auto 2rem;">
-                Get a free 30-minute consultation to discuss your compliance needs and how we can help.
-            </p>
-            <a href="contact.html" class="btn" style="font-size: 1.1rem; padding: 1.2rem 3rem;">Book Free
-                Consultation</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
+    <!-- Footer with CTA -->
     <footer>
+        <div class="footer-cta">
+            <div class="container text-center">
+                <span class="mono">// Ready?</span>
+                <h2 class="cta-heading mt-1">Your Site. Your Board. Covered.</h2>
+                <p class="cta-subtitle mt-2">
+                    Book a free consultation. No pitch deck, no pressure — just an honest assessment of where
+                    you stand and what precision compliance looks like.
+                </p>
+                <a href="contact.html" class="btn mt-2">Book Free Consultation</a>
+            </div>
+        </div>
         <div class="container">
-            <p>&copy; 2026 BLVNK Consulting | Gold Coast, QLD</p>
-            <p>B.Eng (Hons) | M.Sustainability | Lead Auditor (ISO 14001, 45001, 9001)</p>
-            <p style="margin-top: 1.5rem;">
-                <a href="mailto:nik.smilevski@gmail.com">nik.smilevski@gmail.com</a>
-            </p>
+            <div class="footer-grid">
+                <div>
+                    <h4>BLVNK Terra</h4>
+                    <p>
+                        Environmental compliance and climate reporting for Australian businesses.
+                        Tier 1 intelligence at independent pricing. Gold Coast focused.
+                    </p>
+                    <p class="mt-2">
+                        <a href="mailto:hello@blvnk.space">hello@blvnk.space</a>
+                    </p>
+                </div>
+                <div>
+                    <h4>Navigate</h4>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="about.html">About</a>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="resources.html">Resources</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <a href="services.html#compliance">Site Audits</a>
+                    <a href="services.html#documentation">EMPs & ESC</a>
+                    <a href="services.html#strategic">Tender Support</a>
+                    <a href="services.html#climate-reporting">AASB S2 Reporting</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 BLVNK Terra | Gold Coast, QLD</p>
+                <p>B.Eng (Hons) | M.Sustainability | Lead Auditor (ISO 14001, 45001, 9001)</p>
+                <span class="footer-status mt-1">
+                    <span class="pulse"></span>
+                    System Online
+                </span>
+            </div>
         </div>
     </footer>
 
     <script>
         function toggleMenu() {
             const navLinks = document.getElementById('navLinks');
+            const toggle = document.querySelector('.menu-toggle');
             navLinks.classList.toggle('active');
+            toggle.classList.toggle('active');
+            const expanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', !expanded);
         }
+
+        // Scroll Reveal
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            if (!reveals.length) return;
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            reveals.forEach(el => observer.observe(el));
+        });
     </script>
 </body>
 
